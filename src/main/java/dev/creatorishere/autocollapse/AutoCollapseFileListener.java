@@ -12,12 +12,21 @@ import com.intellij.openapi.project.Project;
 import com.intellij.openapi.vfs.VirtualFile;
 import org.jetbrains.annotations.NotNull;
 
+import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
+
 public final class AutoCollapseFileListener implements FileEditorManagerListener {
+    private final Set<VirtualFile> openedFiles = ConcurrentHashMap.newKeySet();
+
     @Override
     public void fileOpened(
         @NotNull FileEditorManager source,
         @NotNull VirtualFile file
     ) {
+        if (!openedFiles.add(file)) {
+            return;
+        }
+
         Project project = source.getProject();
 
         for (FileEditor fileEditor : source.getEditors(file)) {

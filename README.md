@@ -5,21 +5,27 @@
 ## English
 
 Auto Collapse on Open is a lightweight plugin for JetBrains IDEs that
-automatically collapses every available folding region when a file opens.
+automatically collapses every available folding region the first time a file
+opens during a project session.
 
 It relies on the folding providers supplied by the IDE and installed language
 plugins. This makes it language-independent: functions, methods, classes,
 blocks, objects, markup sections, and other supported scopes start folded.
 
 There are no actions to run and no per-language configuration. Install the
-plugin and reopen a file.
+plugin and open a file. Reopening it or moving it to another editor window in
+the same project session preserves the folding state you set manually.
 
 ## Русский
 
 Плагин для IDE на IntelliJ Platform автоматически схлопывает все доступные
-fold-регионы сразу после открытия файла. Он не зависит от конкретного языка:
-функции, классы, блоки, объекты и другие области схлопываются в соответствии
-с folding-провайдером установленного языкового плагина.
+fold-регионы при первом открытии файла в текущей сессии проекта. Он не зависит
+от конкретного языка: функции, классы, блоки, объекты и другие области
+схлопываются в соответствии с folding-провайдером установленного языкового
+плагина.
+
+При повторном открытии файла или переносе вкладки в другое окно плагин сохраняет
+настроенное вручную состояние сворачивания.
 
 ## Сборка
 

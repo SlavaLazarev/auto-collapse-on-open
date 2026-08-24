@@ -4,14 +4,20 @@
     <vendor>Вячеслав Стручков</vendor>
 
     <description><![CDATA[
-        <p>Automatically collapses every available folding region when a file is opened.</p>
+        <p>Automatically collapses every available folding region the first time a file is
+        opened during a project session.</p>
         <p>It works with folding regions supplied by any language plugin, so functions,
         methods, classes, blocks, objects, markup sections, and other scopes start folded.</p>
-        <p>There are no actions to run and no per-language setup: install the plugin and
-        reopen a file.</p>
+        <p>Reopening the file or moving it to another editor window preserves the folding
+        state you set manually.</p>
     ]]></description>
 
     <change-notes><![CDATA[
+        <h3>1.0.2</h3>
+        <ul>
+            <li>Each file is now collapsed only once per project session.</li>
+            <li>Reopening a file or moving it to another editor window preserves its folding state.</li>
+        </ul>
         <h3>1.0.1</h3>
         <ul>
             <li>Initial public release.</li>
